@@ -1,4 +1,7 @@
-# nvim
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="nvim: My Neovim config, built on NvChad." src=".github/readme/hero-light.svg">
+</picture>
 
 
 
